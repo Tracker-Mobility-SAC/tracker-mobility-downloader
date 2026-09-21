@@ -9,10 +9,10 @@ window.SITE_CONFIG = {
         description: 'Herramienta especializada para trabajadores de Tracker Mobility que realizan visitas domiciliarias para validación de identidad y recopilación de información de clientes.'
     },
     
-    // Configuración de descarga
+    // Configuración de descarga (única fuente de la URL del APK: botón y enlace directo)
     download: {
         fileName: 'app-tracker-mobility.apk',
-        url: 'https://pub-f4bd5db9be684595ae70cb0b206be30a.r2.dev/app-tracker-mobility.apk',
+        url: 'https://pub-f4bd5db9be684595ae70cb0b206be30a.r2.dev/tracker-mobility-v1.0.0-build1-2026-09-20.apk',
         delayMs: 2000
     },
     
