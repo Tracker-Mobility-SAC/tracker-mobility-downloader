@@ -1,7 +1,7 @@
-// Configuración y variables globales (la URL del APK se define en config.js)
+// Configuración y variables globales
 const CONFIG = {
-    APK_FILE: window.SITE_CONFIG.download.url,
-    APK_FILENAME: window.SITE_CONFIG.download.fileName,
+    APK_FILE: 'https://pub-f4bd5db9be684595ae70cb0b206be30a.r2.dev/tracker-mobility-v1.0.0-build1-2026-09-20.apk',
+    APK_FILENAME: 'app-tracker-mobility.apk',
     VERSION: '1.0.0',
     APP_SIZE: '~25 MB',
     MIN_ANDROID: '7.0+'
