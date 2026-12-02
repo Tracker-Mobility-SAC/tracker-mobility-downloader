@@ -3,8 +3,8 @@ window.SITE_CONFIG = {
     // Información de la aplicación
     app: {
         name: 'Tracker Mobility',
-        version: '1.0.0',
-        size: '~25 MB',
+        version: '1.1.0',
+        size: '~57 MB',
         minAndroid: '7.0+',
         description: 'Herramienta especializada para trabajadores de Tracker Mobility que realizan visitas domiciliarias para validación de identidad y recopilación de información de clientes.'
     },
@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
     // Configuración de descarga
     download: {
         fileName: 'app-tracker-mobility.apk',
-        url: 'https://pub-f4bd5db9be684595ae70cb0b206be30a.r2.dev/tracker-mobility-v1.0.0-build1-2026-09-20.apk',
+        url: 'https://pub-f4bd5db9be684595ae70cb0b206be30a.r2.dev/tracker-mobility-1.1.0.apk',
         delayMs: 2000
     },
     
@@ -46,11 +46,11 @@ window.SITE_CONFIG = {
     appInfo: [
         {
             icon: 'fas fa-mobile-alt',
-            text: 'Versión: 1.0.0'
+            text: 'Versión: 1.1.0'
         },
         {
             icon: 'fas fa-download',
-            text: 'Tamaño: ~25 MB'
+            text: 'Tamaño: ~57 MB'
         },
         {
             icon: 'fab fa-android',

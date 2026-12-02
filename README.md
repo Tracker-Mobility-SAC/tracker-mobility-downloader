@@ -14,7 +14,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versión-1.0.0-4A90E2?style=for-the-badge&labelColor=1a1a2e" alt="Versión">
+  <img src="https://img.shields.io/badge/versión-1.1.0-4A90E2?style=for-the-badge&labelColor=1a1a2e" alt="Versión">
   <img src="https://img.shields.io/badge/licencia-Propietaria-E74C3C?style=for-the-badge&labelColor=1a1a2e" alt="Licencia">
   <img src="https://img.shields.io/badge/Android-7.0+-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1a1a2e" alt="Android">
   <img src="https://img.shields.io/badge/Estado-Producción-2ECC71?style=for-the-badge&labelColor=1a1a2e" alt="Estado">
@@ -33,8 +33,8 @@
 <br/>
 
 <p align="center">
-  <a href="src/downloads/app-tracker-mobility.apk">
-    <img src="https://img.shields.io/badge/⬇️_DESCARGAR_APK-25MB-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1a1a2e" alt="Descargar APK">
+  <a href="https://pub-f4bd5db9be684595ae70cb0b206be30a.r2.dev/tracker-mobility-1.1.0.apk">
+    <img src="https://img.shields.io/badge/⬇️_DESCARGAR_APK-57MB-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1a1a2e" alt="Descargar APK">
   </a>
   <a href="LEGAL.md">
     <img src="https://img.shields.io/badge/📄_DOCUMENTACIÓN_LEGAL-Ver-F39C12?style=for-the-badge&labelColor=1a1a2e" alt="Legal">
