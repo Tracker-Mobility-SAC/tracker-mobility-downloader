@@ -251,6 +251,7 @@ function isIOSDevice() {
 document.addEventListener('DOMContentLoaded', () => {
     downloadBtn.addEventListener('click', downloadAPK);
     syncDirectDownloadLink();
+    updateFooterYear();
     handleIOSRestrictions();
 });
 
@@ -260,6 +261,12 @@ function syncDirectDownloadLink() {
     if (!directLink) return;
     directLink.href = CONFIG.APK_FILE;
     directLink.download = CONFIG.APK_FILENAME;
+}
+
+// Mostrar el año actual en el pie de página
+function updateFooterYear() {
+    const yearElement = document.getElementById('currentYear');
+    if (yearElement) yearElement.textContent = new Date().getFullYear();
 }
 
 // Deshabilitar descarga en iOS
