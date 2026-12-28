@@ -14,6 +14,7 @@ $RECYCLE.BIN/
 .LSOverride
 
 # Archivos de descarga ( binarios)
+*.apk
 *.aab
 *.ipa
 *.exe
@@ -58,7 +59,6 @@ build/
 # Archivos de backup
 *.bak
 *.backup
-*~
 
 # Archivos de sistema
 .Spotlight-V100
