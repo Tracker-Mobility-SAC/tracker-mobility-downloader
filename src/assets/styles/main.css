@@ -8,7 +8,6 @@
 :root {
     --primary-color: #6366f1;
     --primary-dark: #4f46e5;
-    --secondary-color: #10b981;
     --accent-color: #f59e0b;
     --text-dark: #1f2937;
     --text-light: #6b7280;
@@ -17,7 +16,6 @@
     --border: #e5e7eb;
     --success: #10b981;
     --error: #ef4444;
-    --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
     --gradient: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
 }
@@ -78,17 +76,6 @@ body {
     height: 2.5rem;
     width: auto;
     object-fit: contain;
-}
-
-.logo i {
-    font-size: 1.8rem;
-    color: var(--accent-color);
-}
-
-.header h1 {
-    font-size: 1.6rem;
-    font-weight: 700;
-    margin: 0;
 }
 
 /* Hero Section */
@@ -152,7 +139,7 @@ body {
     transform: translateX(-50%);
     width: 60px;
     height: 4px;
-    background: #374151;
+    background: var(--border);
     border-radius: 2px;
 }
 
@@ -249,126 +236,9 @@ body {
     background: rgba(255, 255, 255, 0.8);
 }
 
-.screen {
-    width: 280px;
-    height: 560px;
-    background: linear-gradient(145deg, #f0f0f0, #ffffff);
-    border-radius: 2rem;
-    padding: 1.5rem;
-    box-shadow: var(--shadow-lg);
-    position: relative;
-}
-
-.phone-mockup::before {
-    content: '';
-    position: absolute;
-    top: 1rem;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 60px;
-    height: 4px;
-    background: var(--border);
-    border-radius: 2px;
-}
-
-.screen {
-    width: 100%;
-    height: 100%;
-    background: var(--gradient);
-    border-radius: 1.5rem;
-    padding: 2rem 1.5rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    color: white;
-    overflow: hidden;
-    position: relative;
-}
-
-.screen::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
-}
-
-.app-icon {
-    width: 80px;
-    height: 80px;
-    background: rgba(255, 255, 255, 0.2);
-    border-radius: 1rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 1rem;
-    backdrop-filter: blur(10px);
-    position: relative;
-    z-index: 1;
-}
-
-.app-icon i {
-    font-size: 2rem;
-    color: var(--accent-color);
-}
-
-.screen h3 {
-    font-size: 1.5rem;
-    font-weight: 600;
-    margin-bottom: 2rem;
-    position: relative;
-    z-index: 1;
-}
-
-.features {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    width: 100%;
-    position: relative;
-    z-index: 1;
-}
-
-.feature {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    padding: 1rem;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 0.5rem;
-    backdrop-filter: blur(5px);
-}
-
-.feature i {
-    color: var(--accent-color);
-    font-size: 1.2rem;
-}
-
-.feature span {
-    font-size: 0.9rem;
-    font-weight: 400;
-}
-
 /* Download Section */
 .download-section {
     text-align: center;
-}
-
-.download-section h2 {
-    font-size: 2.5rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
-    color: var(--text-dark);
-}
-
-.description {
-    font-size: 1.1rem;
-    color: var(--text-light);
-    margin-bottom: 2rem;
-    line-height: 1.7;
 }
 
 .app-info {
@@ -528,10 +398,6 @@ body {
         min-height: 70px;
     }
 
-    .header h1 {
-        font-size: 1.4rem;
-    }
-
     .phone-mockup {
         width: 240px;
         height: 480px;
@@ -556,10 +422,6 @@ body {
 
     .carousel-indicators {
         bottom: 12px;
-    }
-
-    .download-section h2 {
-        font-size: 2rem;
     }
 
     .app-info {
@@ -587,10 +449,6 @@ body {
         padding-top: 60px; /* Ajuste para header en pantallas pequeñas */
     }
 
-    .header h1 {
-        font-size: 1.2rem;
-    }
-
     .header {
         padding: 0.5rem;
         min-height: 60px;
@@ -602,10 +460,6 @@ body {
 
     .logo-img {
         height: 2rem;
-    }
-
-    .logo i {
-        font-size: 1.4rem;
     }
 
     .phone-mockup {
@@ -644,48 +498,12 @@ body {
     .indicator.active {
         width: 16px;
     }
-
-    .download-section h2 {
-        font-size: 1.8rem;
-    }
-
-    .phone-mockup {
-        width: 200px;
-        height: 400px;
-        padding: 1rem;
-    }
-
-    .screen {
-        padding: 1.5rem 1rem;
-    }
-
-    .app-icon {
-        width: 60px;
-        height: 60px;
-    }
-
-    .app-icon i {
-        font-size: 1.5rem;
-    }
 }
 
 /* Estilos para nota de autorización */
 .install-note strong {
     color: var(--error);
     font-weight: 600;
-}
-
-.install-note:first-of-type {
-    background: linear-gradient(135deg, #fef3c7, #fbbf24);
-    color: #92400e;
-    border-left-color: var(--accent-color);
-    margin-bottom: 1rem;
-    padding: 1.5rem;
-}
-
-.install-note:first-of-type i {
-    color: var(--accent-color);
-    font-size: 1.3rem;
 }
 
 /* Animaciones adicionales */
