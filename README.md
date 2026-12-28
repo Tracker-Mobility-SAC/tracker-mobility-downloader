@@ -65,6 +65,32 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 <br/>
 <br/>
 
+## 🌐 Este Repositorio
+
+Contiene la **página de descarga** de la aplicación: un sitio estático, sin dependencias ni compilación, disponible en [tracker-mobility-sac.github.io/tracker-mobility-downloader](https://tracker-mobility-sac.github.io/tracker-mobility-downloader/). El APK está alojado en Cloudflare R2, no en el repositorio.
+
+| Archivo | Contenido |
+|:--------|:----------|
+| [`index.html`](index.html) | La página: textos, versión, tamaño y enlace directo al APK |
+| [`src/assets/js/app.js`](src/assets/js/app.js) | Botón de descarga, carrusel, aviso en iOS y año del pie de página |
+| [`src/assets/styles/main.css`](src/assets/styles/main.css) | Colores y estilos de la página |
+| [`src/assets/css/components.css`](src/assets/css/components.css) | Texto del logo |
+| [`src/assets/img/`](src/assets/img/) | Logo, icono y capturas de la aplicación |
+
+### Publicar una versión de la aplicación
+
+1. Subir el APK a R2 con el nombre `tracker-mobility-<versión>.apk` y comprobar que su URL responde.
+2. Poner esa URL en `CONFIG.APK_FILE` (`src/assets/js/app.js`), que usan el botón y el enlace directo, y en el enlace directo de `index.html`, que es el que funciona sin JavaScript.
+3. Actualizar en `index.html` la versión, el tamaño y el aviso para quienes tienen otra versión instalada.
+4. Cambiar el sufijo `?v=<versión>-build<código>-<fecha>` de los CSS y del JS en `index.html`, para que el navegador no use los archivos guardados.
+5. Actualizar en este README la versión, la URL y el tamaño del APK.
+6. Llevar los cambios a `master`: GitHub Pages publica la raíz de esa rama. El trabajo se integra en `develop`.
+
+Para ver la página en local basta con servir la carpeta, por ejemplo con `npx serve`.
+
+<br/>
+<br/>
+
 <div align="center">
 
 ## ✨ Características Principales
