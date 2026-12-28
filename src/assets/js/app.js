@@ -343,9 +343,7 @@ if (slides.length > 0) {
             clearInterval(autoSlideInterval);
         });
         
-        carouselContainer.addEventListener('mouseleave', () => {
-            autoSlideInterval = setInterval(nextSlide, 4000);
-        });
+        carouselContainer.addEventListener('mouseleave', resetAutoSlide);
     }
 }
 
