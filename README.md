@@ -60,7 +60,7 @@ Esta es una <strong>aplicación móvil empresarial</strong> desarrollada por <st
 </p>
 </blockquote>
 
-La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segura para gestionar visitas de campo, capturar evidencias documentales y garantizar la trazabilidad de las operaciones mediante geolocalización y sincronización de datos en tiempo real.
+La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segura para gestionar visitas de campo, capturar evidencias documentales y enviar los resultados al sistema central (ERP) de la empresa.
 
 <br/>
 <br/>
@@ -78,20 +78,20 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 <td width="33%" align="center">
 <img src="https://img.icons8.com/fluency/96/000000/marker.png" width="72"/>
 <br/><br/>
-<h3>📍 Geolocalización</h3>
-<p>Verificación de ubicación mediante GPS integrado</p>
+<h3>📍 Ubicación del Domicilio</h3>
+<p>Abre en Google Maps la dirección de la visita</p>
 </td>
 <td width="33%" align="center">
 <img src="https://img.icons8.com/fluency/96/000000/camera.png" width="72"/>
 <br/><br/>
 <h3>📸 Captura de Evidencias</h3>
-<p>Fotografías y documentos con marca de tiempo</p>
+<p>Fotografías del domicilio y de los documentos</p>
 </td>
 <td width="33%" align="center">
 <img src="https://img.icons8.com/fluency/96/000000/offline.png" width="72"/>
 <br/><br/>
 <h3>📡 Modo Offline</h3>
-<p>Funcionamiento sin conexión con sincronización automática</p>
+<p>El formulario se guarda en el teléfono y el verificador lo envía al tener conexión</p>
 </td>
 </tr>
 <tr>
@@ -99,7 +99,7 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 <img src="https://img.icons8.com/fluency/96/000000/security-checked.png" width="72"/>
 <br/><br/>
 <h3>🔐 Seguridad</h3>
-<p>Cifrado AES-256 y autenticación corporativa</p>
+<p>Acceso con credenciales corporativas y sesión guardada de forma cifrada</p>
 </td>
 <td width="33%" align="center">
 <img src="https://img.icons8.com/fluency/96/000000/document.png" width="72"/>
@@ -110,8 +110,8 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 <td width="33%" align="center">
 <img src="https://img.icons8.com/fluency/96/000000/audit.png" width="72"/>
 <br/><br/>
-<h3>🔍 Trazabilidad</h3>
-<p>Auditoría completa de todas las operaciones</p>
+<h3>🔍 Informes</h3>
+<p>Consulta de los informes de las visitas realizadas</p>
 </td>
 </tr>
 </table>
@@ -132,10 +132,9 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 | Requisito | Especificación |
 |:----------|:---------------|
 | 🤖 **Sistema Operativo** | Android 7.0 (Nougat) o superior |
-| 💾 **Almacenamiento** | Mínimo 50 MB disponibles |
+| 💾 **Almacenamiento** | Más de 57 MB libres (tamaño del APK), además del espacio para las fotos |
 | 📷 **Cámara** | 5MP o superior |
-| 📍 **GPS** | Servicio de ubicación activo |
-| 🌐 **Conectividad** | WiFi o Datos móviles |
+| 🌐 **Conectividad** | WiFi o Datos móviles para iniciar sesión, ver las visitas y enviarlas |
 
 </div>
 
@@ -292,7 +291,7 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 
 - Diseño de interfaz de usuario
 - Módulo de captura de evidencias
-- Geolocalización y mapas
+- Apertura de direcciones en Google Maps
 - Testing y QA
 
 <br/>
@@ -353,10 +352,8 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1a1a2e" alt="Android">
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=1a1a2e" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=1a1a2e" alt="Java">
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1a1a2e" alt="SQLite">
-  <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=google-maps&logoColor=white&labelColor=1a1a2e" alt="Google Maps">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=1a1a2e" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white&labelColor=1a1a2e" alt="Dart">
 </p>
 
 <br/>
@@ -365,28 +362,28 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 <tr>
 <td align="center" width="16.66%">
 <img src="https://img.icons8.com/fluency/48/000000/android-os.png" width="48"/><br/><br/>
-<b>Android</b><br/>
-<sub>Java/Kotlin</sub>
+<b>Flutter</b><br/>
+<sub>Dart</sub>
 </td>
 <td align="center" width="16.66%">
 <img src="https://img.icons8.com/fluency/48/000000/database.png" width="48"/><br/><br/>
-<b>SQLite</b><br/>
-<sub>Base de datos local</sub>
+<b>Hive</b><br/>
+<sub>Almacenamiento local</sub>
 </td>
 <td align="center" width="16.66%">
 <img src="https://img.icons8.com/fluency/48/000000/module.png" width="48"/><br/><br/>
-<b>MVVM</b><br/>
+<b>BLoC</b><br/>
 <sub>Clean Architecture</sub>
 </td>
 <td align="center" width="16.66%">
 <img src="https://img.icons8.com/fluency/48/000000/lock.png" width="48"/><br/><br/>
-<b>AES-256</b><br/>
-<sub>Cifrado</sub>
+<b>Secure Storage</b><br/>
+<sub>Sesión cifrada</sub>
 </td>
 <td align="center" width="16.66%">
-<img src="https://img.icons8.com/fluency/48/000000/google-maps-new.png" width="48"/><br/><br/>
-<b>Maps API</b><br/>
-<sub>Geolocalización</sub>
+<img src="https://img.icons8.com/fluency/48/000000/cloud.png" width="48"/><br/><br/>
+<b>Dio</b><br/>
+<sub>Cliente HTTP</sub>
 </td>
 <td align="center" width="16.66%">
 <img src="https://img.icons8.com/fluency/48/000000/api-settings.png" width="48"/><br/><br/>
@@ -427,20 +424,15 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 
 <table align="center">
 <tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <img src="https://img.icons8.com/fluency/48/000000/document.png" width="56"/><br/><br/>
 <b><a href="LICENSE">Licencia</a></b><br/>
 <sub>Software propietario</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <img src="https://img.icons8.com/fluency/48/000000/law-document.png" width="56"/><br/><br/>
 <b><a href="LEGAL.md">Legal</a></b><br/>
 <sub>Términos y políticas</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/48/000000/book.png" width="56"/><br/><br/>
-<b>Guía de Usuario</b><br/>
-<sub>Portal corporativo</sub>
 </td>
 </tr>
 </table>
@@ -499,7 +491,7 @@ La plataforma proporciona a Tracker Mobility SAC una herramienta robusta y segur
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Copyright-©_2025_Metasoft_Solutions_SAC-4A90E2?style=for-the-badge&labelColor=1a1a2e" alt="Copyright">
+  <img src="https://img.shields.io/badge/Copyright-©_Metasoft_Solutions_SAC-4A90E2?style=for-the-badge&labelColor=1a1a2e" alt="Copyright">
   <img src="https://img.shields.io/badge/Derechos-Todos_Reservados-E74C3C?style=for-the-badge&labelColor=1a1a2e" alt="Derechos">
 </p>
 
@@ -608,7 +600,7 @@ Para información detallada sobre términos de uso, licencia y políticas, consu
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hecho_con-❤️_en_Perú-E74C3C?style=for-the-badge&labelColor=1a1a2e" alt="Perú">
-  <img src="https://img.shields.io/badge/Copyright-©_2025_Metasoft_Solutions-4A90E2?style=for-the-badge&labelColor=1a1a2e" alt="2025">
+  <img src="https://img.shields.io/badge/Copyright-©_Metasoft_Solutions-4A90E2?style=for-the-badge&labelColor=1a1a2e" alt="Copyright">
 </p>
 
 <br/>
